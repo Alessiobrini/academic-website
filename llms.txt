@@ -27,6 +27,7 @@ Contact: alessio [dot] brini [at] duke [dot] edu
 
 ## Published papers
 
+- [Do Rollups Self-Organize? Multi-Agent Reinforcement Learning in the EIP-4844 Blob Fee Market](https://arxiv.org/abs/2610.15256). Alessio Brini. Proceedings of the 2026 IEEE 4th International Conference on Artificial Intelligence, Blockchain, and Internet of Things (AIBThings 2026), 2026.
 - [On Deep Reinforcement Learning for Dynamic Trading with PPO: Challenges and Future Directions](https://doi.org/10.3905/jfds.2026.001). Alessio Brini, Petter N Kolm. The Journal of Financial Data Science, 2026.
 - [Beyond Average Hive Performance: Tail Risk Measurement in Italian Apiculture with Honey-at-Risk](https://doi.org/10.1002/env.70106). Alessio Brini, Giacomo Toscano, Ginevra Virginia Lombardi, Maria Elvira Mancino. Environmetrics, 2026.
 - [StableAML: Machine Learning for Behavioral Wallet Detection in Stablecoin Anti-Money Laundering on Ethereum](https://doi.org/10.55092/blockchain20260007). Luciano Juvinski, Haochen Li, Alessio Brini. Blockchain, 2026.
@@ -42,6 +43,7 @@ Contact: alessio [dot] brini [at] duke [dot] edu
 
 ## Working papers
 
+- [Graphlet-based Decentralized Finance Transaction Method Classification](https://arxiv.org/abs/2610.23466). Célestin Coquidé, Alessio Brini, Natkamon Tovanich. arXiv preprint arXiv:2610.23466, 2026.
 - [A Nonlinear Target-Factor Model with Attention Mechanism for Mixed-Frequency Data](https://arxiv.org/abs/2601.16274). Alessio Brini, Ekaterina Seregina. arXiv preprint arXiv:2601.16274, 2026. Code: https://github.com/Alessiobrini/mixed-panels-transformer-encoder
 - [Forecasting Realized Volatility with Time Series Foundation Models: A Comparison with Econometric Benchmarks](https://arxiv.org/abs/2607.05291). Alessio Brini. arXiv preprint arXiv:2607.05291, 2026. Code: https://github.com/Alessiobrini/tsfm-rv
 - [Improving DeFi Accessibility through Efficient Liquidity Provisioning with Deep Reinforcement Learning](https://arxiv.org/abs/2501.07508). Haonan Xu, Alessio Brini. arXiv preprint arXiv:2501.07508, 2025. Code: https://github.com/Alessiobrini/deeprl-liquidity-provision-uniswapv3

@@ -27,6 +27,10 @@ Contact: alessio [dot] brini [at] duke [dot] edu
 
 ## Published papers
 
+- [Do Rollups Self-Organize? Multi-Agent Reinforcement Learning in the EIP-4844 Blob Fee Market](https://arxiv.org/abs/2610.15256). Alessio Brini. Proceedings of the 2026 IEEE 4th International Conference on Artificial Intelligence, Blockchain, and Internet of Things (AIBThings 2026), 2026.
+
+  EIP-4844 gave Ethereum rollups a separate fee dimension for data, governed by a multiplicative update rule that targets three “blobs” per block. Whether this target is reached depends on how many independent, self-interested rollups choose to post data, a question that closed-form models address only for a single agent under exogenous prices or in a static equilibrium. We propose a calibrated multi-agent reinforcement learning environment for the blob fee market in which the blob base fee is endogenous, set by the EIP-4844 rule on the aggregated decisions of heterogeneous rollups fit to post-Dencun Ethereum data. After confirming that the environment reproduces the known single-agent analytical optimum, we show that independent learners, with no convergence guarantee, still settle near the target without coordination (3.32 ± 0.01 blobs per block over five seeds). Over a fiftyfold demand range (10× to 500×), supply stays at the target from 10× to 200× and rises above it at higher demand, where the fee can no longer hold it. Posting frequency increases with rollup size, an emergent analog of the size threshold predicted by prior theory. A costless layer-1 calldata outside option pushes the fee down by roughly an order of magnitude while aggregate supply stays at the target, so the fee rule acts as a negative-feedback controller on decentralized supply.
+
 - [On Deep Reinforcement Learning for Dynamic Trading with PPO: Challenges and Future Directions](https://doi.org/10.3905/jfds.2026.001). Alessio Brini, Petter N Kolm. The Journal of Financial Data Science, 2026.
 
   Model-free deep reinforcement learning (DRL) offers a flexible framework for sequential decision-making in finance but faces unique challenges from the stochastic, non-stationary nature of financial markets. We examine the proximal policy optimization (PPO) algorithm for dynamic trading with time-varying alpha and price impact. Using a simulated environment with a closed-form optimal policy, we benchmark PPO’s efficiency and accuracy. We demonstrate how methods of bounding and rescaling its continuous action space significantly impact the training and performance of the DRL agent. We find that clipping the action space yields faster in-sample convergence, and rescaling actions to match the actual range of possible trades is essential for unbiased convergence to the optimal solution. In empirical tests on Dow Jones Industrial Average data with bootstrapped alphas, we show that PPO performance improves when signals are stronger and forecasts span multiple horizons. Our findings highlight the importance of domain-specific adaptations, particularly action space engineering and informative state design, when applying DRL to trading.
@@ -77,6 +81,10 @@ Contact: alessio [dot] brini [at] duke [dot] edu
 
 
 ## Working papers
+
+- [Graphlet-based Decentralized Finance Transaction Method Classification](https://arxiv.org/abs/2610.23466). Célestin Coquidé, Alessio Brini, Natkamon Tovanich. arXiv preprint arXiv:2610.23466, 2026.
+
+  Decentralized Finance (DeFi) transactions involve complex interactions among accounts, smart contracts, and tokens. We investigate whether network topology can identify transaction methods that describe DeFi operations. We extract directed graphlet features to classify the 30 most frequent methods. Our results show that graphlet features complement event log counts in improving classification performance. Using SHapley Additive exPlanations (SHAP), we further derive model explanations that reveal method-specific graphlet structural patterns.
 
 - [A Nonlinear Target-Factor Model with Attention Mechanism for Mixed-Frequency Data](https://arxiv.org/abs/2601.16274). Alessio Brini, Ekaterina Seregina. arXiv preprint arXiv:2601.16274, 2026. Code: https://github.com/Alessiobrini/mixed-panels-transformer-encoder
 
