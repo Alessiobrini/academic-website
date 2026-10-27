@@ -14,6 +14,10 @@ nav_order: 5
 
   <ul class="course-list">
     <li class="course-item">
+      <div class="course-line"><span class="course-code">FINTECH 590</span><span class="course-title">Agentic AI Systems for Finance</span></div>
+      <p class="course-desc">New for Spring 2027. Students build agents that call language models and external tools to carry out finance workflows, and most of the course covers how to evaluate and audit the actions those agents take.</p>
+    </li>
+    <li class="course-item">
       <div class="course-line"><span class="course-code">FINTECH 540</span><span class="course-title">Machine Learning for FinTech</span></div>
       <p class="course-desc">Students implement supervised, unsupervised, and reinforcement-learning models in Python and apply them to real financial datasets in weekly coding labs.</p>
     </li>
