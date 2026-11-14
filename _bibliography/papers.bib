@@ -5,7 +5,32 @@
   booktitle={Proceedings of the 2026 IEEE 4th International Conference on Artificial Intelligence, Blockchain, and Internet of Things (AIBThings 2026)},
   year={2026},
   arxiv={2610.15256},
-  preview={arxiv.jpg},
+  preview={ieee.svg},
+  keywords = {published}
+}
+
+@inproceedings{mahesh2026execution,
+  title={Execution-Aware Benchmarking of Reinforcement Learning for Concentrated Liquidity Provision},
+  abstract={We introduce the Concentrated Liquidity Execution Benchmark (CLEB), an execution-aware testbed for reinforcement learning (RL) in liquidity provision on Uniswap v3. We control four evaluation axes at once, fee accounting, model selection without data leakage, executable action geometry, and operating costs. We build CLEB from 22.6 million Ethereum mainnet swaps across six pools (three token pairs at two fee tiers) and evaluate five RL algorithms and six heuristics on held-out walk-forward windows. We average across seeds within windows and report paired bootstrap intervals with Holm correction. When rebalancing conserves value and fees are attributed swap by swap, every strategy's mean sits below holding and no algorithm dominates across pools. Evaluated deterministically, each learned policy executes one action in each held-out window of its first seed's recorded trace. To test whether this collapse is economically appropriate, we evaluate every action at each decision state and fit a decision stump over the same state variables. The stump produces no reliable test advantage over a fixed range width selected on validation, and in no pool does a learned policy improve on the best validation heuristic at every block length. Because a maximum over realized outcomes disagrees with a fixed action even without predictable state-dependent gains, we report the hindsight comparison as descriptive. Matching executable action geometry across fee tiers changes which strategy has the highest mean in four of six pools and eliminates the apparent lead of one learned policy over the other learned policies at the 0.30\% tier. Across capital and gas levels, recentering an out-of-range position is worse than leaving it unchanged in every 0.05\% cell and only descriptively favorable in most 0.30\% cells. With this state and action set, CLEB therefore characterizes active liquidity provision on this panel as heterogeneous loss mitigation rather than premium capture.},
+  author={Mahesh, Arjun and Brini, Alessio},
+  booktitle={Proceedings of the 7th ACM International Conference on AI in Finance},
+  pages={595--603},
+  year={2026},
+  doi={10.1145/3858063.3858832},
+  code={https://github.com/Alessiobrini/deeprl-liquidity-provision-uniswapv3},
+  preview={acm.svg},
+  keywords = {published}
+}
+
+@inproceedings{brini2026pointintime,
+  title={Point-in-Time Encoders for Earnings Calls},
+  abstract={Text encoders turn earnings calls into vectors for search, for language models that answer from retrieved passages, and for forecasting models. A live retriever can use an encoder trained once on all available text, as finance retrievers are, but a backtest needs an encoder that read no text written after the date of each vector. To address this look-ahead bias, from 412,248 calls we train vintages under four pretraining recipes, with yearly cutoffs from 2010 to 2024, and each vintage reads only text dated on or before its cutoff. We then fine-tune each vintage on the question-answer pairs of the calls themselves. The vintages we train on calls alone, with 33.8M parameters, retrieve answers on held-out calls better than the general retrievers we tested in every test quarter. Their vectors also raise by about half the rank correlation between next-day returns and forecasts built from past returns and firm size. When each vintage continues the previous one, a later vintage retrieves better on earlier quarters than the vintage available at the time, and a point-in-time language model that answers from the passages the later vintage retrieves inherits the gain. The 2024 vintage of our families also forecasts earnings surprises better, although the interval of this gain includes zero on calls that no vintage read. It forecasts returns no better, so point-in-time vintages matter most for retrieval and little for forecasts of returns.},
+  author={Brini, Alessio},
+  booktitle={Proceedings of the 3rd IEEE International Workshop on Large Language Models for Finance, IEEE International Conference on Big Data (BigData 2026)},
+  year={2026},
+  arxiv={2611.14325},
+  code={https://github.com/Alessiobrini/point-in-time-encoders-for-earnings-calls},
+  preview={ieee.svg},
   keywords = {published}
 }
 
@@ -51,14 +76,16 @@
   keywords = {published}
 }
 
-@article{coquide2026graphlet,
+@inproceedings{coquide2026graphlet,
   title={Graphlet-based Decentralized Finance Transaction Method Classification},
   abstract={Decentralized Finance (DeFi) transactions involve complex interactions among accounts, smart contracts, and tokens. We investigate whether network topology can identify transaction methods that describe DeFi operations. We extract directed graphlet features to classify the 30 most frequent methods. Our results show that graphlet features complement event log counts in improving classification performance. Using SHapley Additive exPlanations (SHAP), we further derive model explanations that reveal method-specific graphlet structural patterns.},
   author={Coquidé, Célestin and Brini, Alessio and Tovanich, Natkamon},
-  journal={arXiv preprint arXiv:2610.23466},
+  booktitle={Proceedings of the International Conference on Complex Networks and their Applications (Complex Networks 2026)},
+  publisher={Springer},
   year={2026},
-  preview={arxiv.jpg},
-  keywords = {working-paper}
+  arxiv={2610.23466},
+  preview={springer.jpg},
+  keywords = {published}
 }
 
 @article{brini2026nonlinear,

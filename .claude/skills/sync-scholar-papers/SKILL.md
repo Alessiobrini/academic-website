@@ -36,7 +36,7 @@ Trigger phrases:
    - **Skipped per memory**: list them briefly so the user can confirm the skip list is still right.
 8. If the user confirms additions, draft BibTeX entries using the same style as existing entries in `papers.bib`:
    - Citation key: `<lastauthor><year><shortslug>` lowercase (e.g., `brini2026ppo`).
-   - For published papers: include `journal`, `year`, `publisher` if known; set `keywords = {published}`.
+   - For published papers: include `journal`, `year`, `publisher` if known; set `keywords = {published}`. Use `@article` for a journal paper and `@inproceedings` (with `booktitle`) for a conference or archival workshop paper, because `/publications/` splits published papers into Journal Articles and Conference Proceedings by entry type, and any other type is silently left off the page.
    - For preprints: use the actual venue as the journal (e.g., `arXiv preprint arXiv:XXXX.XXXXX`, `Available at SSRN <id>`); set `keywords = {working-paper}`.
    - Insert at the top of the file to maintain newest-first ordering (matches `publications.md` which sorts by `year` desc anyway, but in-file ordering is a nice-to-have).
    - Use `selected = {true}` only if the user asks.
@@ -79,8 +79,10 @@ These are already in `assets/img/publication_preview/` and should be reused, not
 | arXiv preprint                              | `arxiv.jpg`     |
 | SSRN working paper                          | `ssrn.png`      |
 | ACM conference proceedings (ICAIF, etc.)    | `acm.svg`       |
+| IEEE conference / workshop proceedings (AIBThings, IEEE BigData workshops, etc.) | `ieee.svg` |
+| Springer conference proceedings (Complex Networks, Studies in Computational Intelligence, etc.) | `springer.jpg` |
 
-Rationale for `acm.svg` on ACM proceedings: per-conference logos (e.g., ICAIF'24 vs ICAIF'25) change every year, so the stable ACM mark is preferred.
+Rationale for `acm.svg` on ACM proceedings: per-conference logos (e.g., ICAIF'24 vs ICAIF'25) change every year, so the stable ACM mark is preferred. The same holds for `ieee.svg` (the IEEE master logo from Wikimedia Commons, `IEEE_logo.svg`), which replaces the arXiv logo on an IEEE paper even when the entry also carries an `arxiv` ID. `springer.jpg` is the generic Springer horse mark cropped from a Springer proceedings cover (the 2024 Complex Networks volume, ISBN 978-3-031-82431-9); never use a whole volume cover for a paper in a different volume.
 
 ### Step 2 — reuse a per-journal cover already in the folder
 
