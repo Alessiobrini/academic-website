@@ -6,6 +6,7 @@ description: Peer-reviewed articles and working papers on machine learning in fi
 nav: true
 nav_order: 1
 wide: true
+hide_description: true
 ---
 <!-- _pages/publications.md -->
 <div class="publications pubs-compact">
