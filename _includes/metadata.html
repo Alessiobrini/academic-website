@@ -24,13 +24,15 @@
         {%- capture title -%}{{ site.title }}{%- endcapture -%}
     {%- endif -%}
     {%- assign title = title | normalize_whitespace | strip -%}
+    {%- comment -%} Page titles stay lowercase in the navbar and page header (al-folio style). Search results, social cards and JSON-LD get the first letter capitalized. {%- endcomment -%}
+    {%- capture page_title -%}{{ page.title | slice: 0 | upcase }}{{ page.title | slice: 1, 500 }}{%- endcapture -%}
     {% if page.url == '/blog/index.html' %}
         {{ site.blog_nav_title }} | {{ title }}
     {%- elsif page.title != "blank" and page.url != "/" -%}
         {%- if page.title == nil or page.title == "" -%}
             {{ page.date | date: "%Y" }} | {{ title }}
         {%- else -%}
-            {{ page.title }} | {{ title }}
+            {{ page_title }} | {{ title }}
         {%- endif -%}
     {%- else -%}
         {{ title }}
@@ -47,7 +49,7 @@
     <!-- OpenGraph -->
     <meta property="og:site_name" content="{{ title }}" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="{%- if page.title -%}{{ title }} | {{ page.title }}{%- else -%}{{ title }}{%- endif -%}" />
+    <meta property="og:title" content="{%- if page.title -%}{{ title }} | {{ page_title }}{%- else -%}{{ title }}{%- endif -%}" />
     <meta property="og:url" content="{{ page.url | prepend: site.baseurl | prepend: site.url | remove_first: 'index.html' }}" />
     <meta property="og:description" content="{%- if page.description -%}{{ page.description | strip | escape }}{%- else -%}{{ site.description | strip | escape }}{%- endif -%}" />
     {% if page.og_image or site.og_image -%}
@@ -57,7 +59,7 @@
 
     <!-- Twitter card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="{%- if page.title -%}{{ page.title }}{%- else -%}{{ title }}{%- endif -%}" />
+    <meta name="twitter:title" content="{%- if page.title -%}{{ page_title }}{%- else -%}{{ title }}{%- endif -%}" />
     <meta name="twitter:description" content="{%- if page.description -%}{{ page.description | strip | escape }}{%- else -%}{{ site.description | strip | escape }}{%- endif -%}" />
     {% if page.og_image or site.og_image -%}
     <meta name="twitter:image" content="{%- if page.og_image -%}{{ page.og_image }}{%- else -%}{{ site.og_image }}{%- endif -%}" />
@@ -207,7 +209,7 @@
       {%- assign ld_description = site.description | strip -%}
     {%- endif -%}
     {%- if page.title and page.title != 'blank' and page.url != '/' -%}
-      {%- assign ld_name = page.title | append: ' | ' | append: title -%}
+      {%- assign ld_name = page_title | append: ' | ' | append: title -%}
     {%- else -%}
       {%- assign ld_name = title -%}
     {%- endif -%}
