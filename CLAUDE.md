@@ -45,6 +45,14 @@ The `bin/deploy` script is a legacy manual-deploy path — **do not run it**. De
 - **Page descriptions**: every page in `_pages/` should carry its own `description:` front matter. It becomes that page's meta description and JSON-LD description, and `page` layouts also show it as the subtitle. Set `hide_description: true` to drop the visible subtitle while keeping the meta description (done on `publications.md` on 2026-11-14, where the subtitle repeated the section headings).
 - **Keeping the research profile in sync**: this site is the upstream source for Alessio's research profile at `~/.claude/research/` (agenda derives from `_pages/about.md`, collaborators from `_data/coauthors.yml`, and `publications.md` is reconciled against `_bibliography/papers.bib`). After editing the bio, adding a coauthor, or adding a paper here, run `/research-sync` and review `~/.claude/research/agenda.md` so the two do not drift.
 
+## Duet's pull requests and CV issues
+
+Claude Duet is Alessio's agent in Anthropic's cloud. Every Monday it checks that this site and the CV list his latest papers, talks and teaching, by the protocol in `~/.claude/skills/duet-upkeep/SKILL.md`. It opens a pull request here with the label `duet`, and it puts CV changes in an issue on `Alessiobrini/Academic-CV-Alessio` with the label `cv-update`. It never pushes to `master` and never merges. Alessio merges on GitHub, and the deploy workflow publishes the site.
+
+- **At the start of every session here, run `git fetch` and compare with `origin/master`.** A merged Duet pull request changes GitHub but not this folder. If the folder is behind, pull before any edit.
+- **Open CV issues.** At the start of a session, also run `gh issue list -R Alessiobrini/Academic-CV-Alessio --label cv-update --state open`. If one is open, tell Alessio and apply only the lines he approves. First run `git -C ~/Academia/CV-Alessio pull`, then edit `main.tex` there, commit and push it. Then run `bin/refresh-cv-pdf.sh` and commit `assets/pdf/cv_brini.pdf` here. Close the issue with a comment that names the CV commit, and remind Alessio to pull the change into Overleaf before he edits there.
+- **Every change reaches `master` through a pull request, the Mac's included.** A ruleset blocks direct pushes, force pushes and deletion of `master`, with no bypass, and it does not need an approval. Commit on a branch, push it, and run `gh pr create --fill`. When the build check passes, run `gh pr merge --merge --delete-branch`, then pull `master`. This holds for the CV PDF that `bin/refresh-cv-pdf.sh` produces too. The rule keeps a stray push by Duet off the live site. It cannot stop a merge, since Duet acts with Alessio's account.
+
 ## Style
 
 - American English throughout (already enforced by global instructions).
