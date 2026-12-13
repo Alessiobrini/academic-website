@@ -27,7 +27,7 @@ Contact: alessio [dot] brini [at] duke [dot] edu
 
 ## Published papers
 
-- [Do Rollups Self-Organize? Multi-Agent Reinforcement Learning in the EIP-4844 Blob Fee Market](https://arxiv.org/abs/2610.15256). Alessio Brini. Proceedings of the 2026 IEEE 4th International Conference on Artificial Intelligence, Blockchain, and Internet of Things (AIBThings 2026), 2026.
+- [Do Rollups Self-Organize? Multi-Agent Reinforcement Learning in the EIP-4844 Blob Fee Market](https://doi.org/10.1109/AIBThings71029.2026.11771338). Alessio Brini. Proceedings of the 2026 IEEE 4th International Conference on Artificial Intelligence, Blockchain, and Internet of Things (AIBThings 2026), 2026.
 - [Execution-Aware Benchmarking of Reinforcement Learning for Concentrated Liquidity Provision](https://doi.org/10.1145/3858063.3858832). Arjun Mahesh, Alessio Brini. Proceedings of the 7th ACM International Conference on AI in Finance, 2026. Code: https://github.com/Alessiobrini/deeprl-liquidity-provision-uniswapv3
 - [Point-in-Time Encoders for Earnings Calls](https://arxiv.org/abs/2611.14325). Alessio Brini. Proceedings of the 3rd IEEE International Workshop on Large Language Models for Finance, IEEE International Conference on Big Data (BigData 2026), 2026. Code: https://github.com/Alessiobrini/point-in-time-encoders-for-earnings-calls
 - [On Deep Reinforcement Learning for Dynamic Trading with PPO: Challenges and Future Directions](https://doi.org/10.3905/jfds.2026.001). Alessio Brini, Petter N Kolm. The Journal of Financial Data Science, 2026.
